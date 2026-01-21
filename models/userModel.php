@@ -12,15 +12,7 @@ function authUser($email)
           return null;
            }
 
- function registerUser(
-    $username,
-    $business_name,
-    $email,
-    $phone,
-    $password,
-    $security_question,
-    $security_answer,
-    $role = "Business User"
+ function registerUser($username, $business_name, $email, $phone, $password, $security_question, $security_answer,$role = "Business User"
 ) {
     $conn = dbConnect();
 
@@ -152,4 +144,31 @@ function updateBusinessUserPassword($email, $hashedPassword)
     $conn = dbConnect();
     $sql = "UPDATE users SET password='$hashedPassword' WHERE email='$email' AND role='Business User'";
     return mysqli_query($conn, $sql);
+}
+
+
+function getUserById($userId) {
+    $conn = dbConnect();
+    $sql = "SELECT userId, username, role, business_name, phone, email 
+            FROM users 
+            WHERE userId = ?";
+    $stmt = mysqli_prepare($conn, $sql);
+    mysqli_stmt_bind_param($stmt, "i", $userId);
+    mysqli_stmt_execute($stmt);
+    $result = mysqli_stmt_get_result($stmt);
+
+    return mysqli_fetch_assoc($result);
+}
+
+function updateUserProfile($userId, $username, $businessName, $phone, $email) {
+    $conn = dbConnect();
+    $sql = "UPDATE users 
+            SET username = ?, business_name = ?, phone = ?, email = ?
+            WHERE userId = ?";
+    $stmt = mysqli_prepare($conn, $sql);
+    mysqli_stmt_bind_param($stmt, "ssssi",
+        $username, $businessName, $phone, $email, $userId
+    );
+
+    return mysqli_stmt_execute($stmt);
 }
