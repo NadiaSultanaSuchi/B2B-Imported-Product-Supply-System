@@ -1,0 +1,23 @@
+body {
+    font-family: Arial;
+}
+
+form {
+    width: 350px;
+    margin: 100px auto;
+}
+
+input, select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    background: rgb(2, 56, 74);
+    color: rgb(255, 255, 255);
+    border: none;
+    cursor: pointer;
+}

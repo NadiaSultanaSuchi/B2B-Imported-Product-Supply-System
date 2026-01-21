@@ -1,0 +1,23 @@
+.login_input {
+    padding: 10px;
+}
+
+.login_input label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.login_input input {
+    padding: 6px;
+    width: 70%;
+    box-sizing: border-box;
+}
+
+.loginForm {
+    background: rgb(2, 56, 74);
+    width: 40%;
+    margin: 160px auto;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}

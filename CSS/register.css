@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+}
+
+.regForm {
+    width: 300px;
+    margin: 50px auto;
+}
+
+.regTitle {
+    text-align: center;
+    color: rgb(2, 56, 74);
+}
+
+label {
+    color: rgb(2, 56, 74);
+}
+
+input, select {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid rgb(2, 56, 74);
+}
+
+button {
+    width: 100%;
+    padding: 6px;
+    background-color: rgb(2, 56, 74);
+    color: white;
+    border: none;
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: rgb(2, 56, 74);
+    text-decoration: none;
+}

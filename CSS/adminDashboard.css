@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #b6cadf;
+}
+
+.info {
+    width: 90%;
+    margin: 40px auto;
+    padding: 200px;
+    background: white;
+}
+
+.info h2 {
+    color: rgb(2, 56, 74);
+    margin-bottom: 10px;
+}
+
+.info p {
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid rgb(2, 56, 74);
+    text-align: center;
+}
+
+.card h3 {
+    color: rgb(2, 56, 74);
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 20px;
+    font-weight: bold;
+}
