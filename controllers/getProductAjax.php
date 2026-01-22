@@ -10,9 +10,8 @@ foreach ($products as $product) {
         <h4><?php echo $product['product_name']; ?></h4>
         <p><?php echo $product['product_Description']; ?></p>
         <p>Price: $<?php echo $product['Price']; ?></p>
-        <a href="/B2B_Imported_Product_Supply_System/views/login.php">Buy Now</a>
-
-       
+        <a href="..//..views/BusinessUser_views/payment.php">Buy Now</a>
+        <a href="../../controllers/addToCart.php?id=<?php echo $product['product_id']; ?>">Add to Cart</a>
     </div>
 <?php
 }

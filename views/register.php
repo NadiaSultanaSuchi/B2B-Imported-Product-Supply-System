@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <title>Register</title>
-    <link rel="stylesheet" href="../CSS/register.css">
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="../CSS/registration.css">  
 </head>
 <body>
 
@@ -13,38 +14,37 @@
 
     <form action="../controllers/registerControl.php" method="POST">
 
-    <label>Username</label><br>
-    <input type="text" name="username" required><br><br>
+        <div class="registerForm">
+            <label>Username:</label>
+            <input type="text" name="username" required>
+        </div>
 
-    <label>Business Name</label><br>
-    <input type="text" name="business_name" required><br><br>
+        <div class="registerForm">
+            <label>Business Name:</label>
+            <input type="text" name="business_name" required>
+        </div>
 
-    <label>Email</label><br>
-    <input type="email" name="email" required><br><br>
+        <div class="registerForm">
+            <label>Email:</label>
+            <input type="email" name="email" required>
+        </div>
 
-    <label>Phone</label><br>
-    <input type="text" name="phone" placeholder="01XXXXXXXXX" required><br><br>
+        <div class="registerForm">
+            <label>Phone:</label>
+            <input type="text" name="phone" required>
+        </div>
 
-    <label>Password</label><br>
-    <input type="password" name="password" required><br><br>
+        <div class="registerForm">
+            <label>Password:</label>
+            <input type="password" name="password" required>
+        </div>
 
-    <label>Security Question</label><br>
-    <select name="security_question" required>
-        <option value="">Select a question</option>
-        <option value="Your first pet name?">Your first pet name?</option>
-        <option value="Your birth city?">Your birth city?</option>
-        <option value="Your favorite teacher?">Your favorite teacher?</option>
-    </select><br><br>
+        <div class="registerForm">
+            <input type="submit" value="Register">
+        </div>
 
-    <label>Security Answer</label><br>
-    <input type="text" name="security_answer" required><br><br>
-
-    <button type="submit">Register</button>
-
-</form>
-
-<br>
-<a href="login.php">Already have an account? Login</a>
+    </form>
+</div>
 
 </body>
 </html>

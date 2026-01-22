@@ -1,44 +1,27 @@
-
 <?php
 session_start();
 
-if(isset($_SESSION['userId']) && isset($_SESSION['role'])) {
-    if($_SESSION['role'] !== 'Admin') {
-        header("Location: ../login.php");
-        exit();
+if(isset($_SESSION['userId']) && isset($_SESSION['role']))
+{
+    if($_SESSION['role'] == 'Admin')
+    {
+        
     }
-} else {
-    header("Location: ../login.php");
-    exit();
+    else
+    {
+        header("Location: ../login.php");
+    }
 }
-
+else
+{
+    header("Location: ../login.php");
+}
 ?>
 
 <!doctype html>
 <html>
-<head>
-   <link rel="stylesheet" href="../../CSS/admin.css">
-   <link rel="stylesheet" href="../../CSS/table.css">
-
-</head>
+<head></head>
 <body>
-    <div class="wrapper">
-
-    <div class="sidebar">
-        <h2>Admin Dashboard</h2>
-        <ul>
-            <li><a href="">Dashboard</a></li>
-            <li><a href="GetAllUsers.php">Users</a></li>
-            <li><a href="AddProduct.php">Add products</a></li>
-            <li><a href="GetAllProducts.php">View Products</a></li>
-        </ul>
-    </div>
-
-    
-<div class="header">
-        <div class="adminHeader">
-            <a href="../views/logout.php">Logout</a>
-        </div>
 
 <span><?php if(isset($_GET["msg"])){ echo $_GET["msg"]; } ?></span>
 

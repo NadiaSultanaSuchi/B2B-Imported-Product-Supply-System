@@ -16,18 +16,15 @@
                 <li>
                     <a href="">Home</a>
                 </li>
-                     <li><a href="views/product.php">Products</a></li>
+                     <li><a href="">Products</a></li>
                       <li><a href="">Services</a></li> 
                       <li><a href="">Contact</a></li>
                        <li><a href="views/Register.php">Register</a></li>
                         <li><a href="views/login.php">Login</a></li> 
                     </ul>
                  </nav>
-      <div>  
-            <img class="home_cover" src="./Resources/home.png" alt="Home Image">
-        </div>
-<br>
-           <h1>Suggested For You</h1>
+
+
 
 <div class="home_products"  id="productContainer">
     <script>

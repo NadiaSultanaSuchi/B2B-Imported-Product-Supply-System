@@ -3,10 +3,15 @@
     require_once("../../controllers/findProductControl.php");
     $product=findProduct($_GET["pro_id"]);
     
+   
+    
+
     if(isset($_SESSION['userId']) && isset($_SESSION['role']))
     {
         if($_SESSION['role']=='Admin')
         {
+            
+            
             
             
         }
@@ -27,9 +32,7 @@
 
 <!doctype html>
 <html>
-    <head>
-         <link rel="stylesheet" href="../../CSS/updatePro.css">
-    </head>
+    <head></head>
     <body>
         
         <form action="../../controllers/updateProductInfoControl.php" method="POST">

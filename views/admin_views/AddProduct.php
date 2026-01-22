@@ -32,7 +32,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard</title>    
-    <link rel="stylesheet" href="../../CSS/admin.css">
+    <link rel="stylesheet" href="../admin_views/admin.css">  
 </head>
 <body>
 
@@ -42,7 +42,7 @@
         <h2>Admin Dashboard</h2>
         <ul>
             <li><a href="">Dashboard</a></li>
-            <li><a href="GetAllUsers.php">Users</a></li>
+            <li><a href="addUser.php">Users</a></li>
             <li><a href="AddProduct.php">Add products</a></li>
             <li><a href="GetAllProducts.php">View Products</a></li>
         </ul>
@@ -59,7 +59,9 @@
 
         <div class="productForm">
 
-            <form action="../../controllers/addProductControl.php" method="POST"enctype="multipart/form-data">
+            <form action="../../controllers/addProductControl.php"
+                  method="POST"
+                  enctype="multipart/form-data">
 
                 <div class="products_li">
                     <label for="productName">Product Name:</label>

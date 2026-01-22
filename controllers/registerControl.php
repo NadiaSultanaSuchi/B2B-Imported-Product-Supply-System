@@ -3,14 +3,11 @@ require_once("../models/userModel.php");
 
 if($_SERVER["REQUEST_METHOD"] === "POST"){
 
-    
-     $username          = trim($_POST['username']);
-    $business_name     = trim($_POST['business_name']);
-    $email             = trim($_POST['email']);
-    $phone             = trim($_POST['phone']);
-    $password          = $_POST['password'];
-    $security_question = $_POST['security_question'];
-    $security_answer = trim($_POST['security_answer']);
+    $username = trim($_POST['username']);
+    $business_name = trim($_POST['business_name']);
+    $email = trim($_POST['email']);
+    $phone = trim($_POST['phone']);
+    $password = $_POST['password'];
 
     if(strlen($password) < 8){
         header("Location: ../views/register.php?passwordErr=Password must be at least 8 characters");
@@ -27,8 +24,7 @@ if($_SERVER["REQUEST_METHOD"] === "POST"){
         exit;
     }
 
-    $result = registerUser($username, $business_name, $email, $phone, $password, $security_question,
-        $security_answer);
+    $result = registerUser($username, $business_name, $email, $phone, $password);
 
     if($result){
         header("Location: ../views/login.php");

@@ -16,5 +16,5 @@ if (isset($_POST['add_product'])) {
 
     insertProduct($name, $desc, $qty, $price, $imageName);
 
-    header("Location: ../views/admin_views/GetAllProducts.php");
+    header("Location: ../views/admin_views/addProducts.php");
 }

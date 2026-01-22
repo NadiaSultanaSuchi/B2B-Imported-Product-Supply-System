@@ -70,14 +70,6 @@ function searchProducts($product_id)
     return $products;
 }
 
-function getTotalProducts()
-{
-    $conn = dbConnect();
-    $query = "SELECT COUNT(*) AS total FROM products";
-    $result = mysqli_query($conn, $query);
-    $row = mysqli_fetch_assoc($result);
-    return $row['total'];
-}
 
 
-
+?>

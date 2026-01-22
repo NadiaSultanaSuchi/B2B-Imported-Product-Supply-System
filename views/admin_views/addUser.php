@@ -30,7 +30,7 @@ if (isset($_SESSION['userId']) && isset($_SESSION['role'])) {
         <h2>Admin Dashboard</h2>
         <ul>
             <li><a href="home.php">Dashboard</a></li>
-            <li><a href="GetAllUsers.php">Users</a></li>
+            <li><a href="Users.php">Users</a></li>
             <li><a href="addUser.php">Add User</a></li>
             <li><a href="GetAllProducts.php">View Products</a></li>
         </ul>

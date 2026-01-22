@@ -1,0 +1,61 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.regForm {
+    background: rgba(2, 56, 74, 0.95);
+    width: 380px;
+    margin: auto;
+    margin-top: 120px;
+    text-align: center;
+    color: white;
+    padding: 30px 25px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.regTitle {
+    margin-bottom: 25px;
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.registerForm {
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.registerForm label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ddd;
+}
+
+.registerForm input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    background: rgba(255,255,255,0.95);
+}
+
+.registerForm input[type="submit"] {
+    background: linear-gradient(135deg, #0f2027, #203a43);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.registerForm input[type="submit"]:hover {
+    background: linear-gradient(135deg, #203a43, #0f2027);
+}

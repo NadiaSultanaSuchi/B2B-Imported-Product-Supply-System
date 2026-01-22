@@ -5,7 +5,7 @@
     $user="root";
     $dbpass = "";
 
-    $dbName="b2b_project";
+    $dbName="b2b imported product supply system";
     $port=3306;
 
     function dbConnect()
@@ -25,6 +25,9 @@
     return $conn;
 }
 
+    
+
+    
 
 
 ?>
